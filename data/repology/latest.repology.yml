@@ -1,17 +1,3 @@
-- repo: homebrew
-  srcname: joker
-  visiblename: joker
-  version: 1.10.0
-  origversion: null
-  status: newest
-  summary: Small Clojure interpreter, linter and formatter
-- repo: homebrew
-  srcname: joker
-  visiblename: joker
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Small Clojure interpreter, linter and formatter
 - repo: alpine_3_19
   subrepo: community
   srcname: joker
@@ -90,6 +76,19 @@
     - wanghao03@loongson.cn
   licenses:
     - EPL-1.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: joker
+  binname: joker
+  visiblename: joker
+  version: 1.5.8
+  origversion: 1.5.8-r8
+  status: outdated
+  summary: Small Clojure interpreter, linter and formatter written in Go
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - EPL-1.0
 - repo: alpine_edge
   subrepo: community
   srcname: joker
@@ -139,6 +138,20 @@
     - lmartinez-mirror@aur
   licenses:
     - EPL-1.0
+- repo: homebrew
+  srcname: joker
+  visiblename: joker
+  version: 1.10.0
+  origversion: null
+  status: newest
+  summary: Small Clojure interpreter, linter and formatter
+- repo: homebrew
+  srcname: joker
+  visiblename: joker
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Small Clojure interpreter, linter and formatter
 - repo: nix_stable_24_05
   srcname: joker
   visiblename: joker
@@ -184,6 +197,17 @@
   licenses:
     - EPL-1.0
 - repo: nix_stable_26_05
+  srcname: joker
+  visiblename: joker
+  version: 1.5.8
+  origversion: null
+  status: outdated
+  summary: Small Clojure interpreter and linter written in Go
+  maintainers:
+    - andre.stylianos@gmail.com
+  licenses:
+    - EPL-1.0
+- repo: nix_stable_26_11
   srcname: joker
   visiblename: joker
   version: 1.5.8
