@@ -1,3 +1,14 @@
+- repo: nix_stable_25_05
+  srcname: joker
+  visiblename: joker
+  version: 1.4.1
+  origversion: null
+  status: outdated
+  summary: Small Clojure interpreter and linter written in Go
+  maintainers:
+    - andre.stylianos@gmail.com
+  licenses:
+    - EPL-1.0
 - repo: alpine_3_19
   subrepo: community
   srcname: joker
@@ -22,6 +33,17 @@
   summary: Small Clojure interpreter, linter and formatter written in Go
   maintainers:
     - cielesti@protonmail.com
+  licenses:
+    - EPL-1.0
+- repo: nix_stable_25_11
+  srcname: joker
+  visiblename: joker
+  version: 1.5.8
+  origversion: null
+  status: outdated
+  summary: Small Clojure interpreter and linter written in Go
+  maintainers:
+    - andre.stylianos@gmail.com
   licenses:
     - EPL-1.0
 - repo: alpine_3_21
@@ -111,7 +133,7 @@
   status: newest
   summary: Small Clojure interpreter, linter, and formatter
   maintainers:
-    - lmartinez-mirror@aur
+    - lmartinez-dev@aur
   licenses:
     - EPL-1.0
 - repo: aur
@@ -135,7 +157,7 @@
   status: rolling
   summary: A Clojure interpreter and linter written in Go
   maintainers:
-    - lmartinez-mirror@aur
+    - lmartinez-dev@aur
   licenses:
     - EPL-1.0
 - repo: homebrew
@@ -167,28 +189,6 @@
   srcname: joker
   visiblename: joker
   version: 1.4.0
-  origversion: null
-  status: outdated
-  summary: Small Clojure interpreter and linter written in Go
-  maintainers:
-    - andre.stylianos@gmail.com
-  licenses:
-    - EPL-1.0
-- repo: nix_stable_25_05
-  srcname: joker
-  visiblename: joker
-  version: 1.4.1
-  origversion: null
-  status: outdated
-  summary: Small Clojure interpreter and linter written in Go
-  maintainers:
-    - andre.stylianos@gmail.com
-  licenses:
-    - EPL-1.0
-- repo: nix_stable_25_11
-  srcname: joker
-  visiblename: joker
-  version: 1.5.8
   origversion: null
   status: outdated
   summary: Small Clojure interpreter and linter written in Go
@@ -274,7 +274,7 @@
   binname: joker
   visiblename: lang/joker
   version: 1.10.0
-  origversion: 1.10.0nb4
+  origversion: 1.10.0nb5
   status: newest
   summary: Clojure dialect and linter
   maintainers:
