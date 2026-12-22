@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 31573,
       "digest": null,
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2025-02-20T03:27:25Z",
       "updated_at": "2025-02-20T03:27:25Z",
       "browser_download_url": "https://github.com/txthinking/joker/releases/download/v20250220/joker_darwin_amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 52152,
       "digest": null,
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2025-02-20T03:27:25Z",
       "updated_at": "2025-02-20T03:27:26Z",
       "browser_download_url": "https://github.com/txthinking/joker/releases/download/v20250220/joker_darwin_arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 497128,
       "digest": null,
-      "download_count": 1627,
+      "download_count": 1631,
       "created_at": "2025-02-20T03:27:26Z",
       "updated_at": "2025-02-20T03:27:27Z",
       "browser_download_url": "https://github.com/txthinking/joker/releases/download/v20250220/joker_linux_amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 39496,
       "digest": null,
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2025-02-20T03:27:27Z",
       "updated_at": "2025-02-20T03:27:28Z",
       "browser_download_url": "https://github.com/txthinking/joker/releases/download/v20250220/joker_linux_amd64_gnu"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1456912,
       "digest": null,
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2025-02-20T03:27:28Z",
       "updated_at": "2025-02-20T03:27:29Z",
       "browser_download_url": "https://github.com/txthinking/joker/releases/download/v20250220/joker_linux_arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 45936,
       "digest": null,
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2025-02-20T03:27:29Z",
       "updated_at": "2025-02-20T03:27:30Z",
       "browser_download_url": "https://github.com/txthinking/joker/releases/download/v20250220/joker_linux_arm64_gnu"
